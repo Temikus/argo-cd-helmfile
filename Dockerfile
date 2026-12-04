@@ -102,11 +102,11 @@ RUN groupadd -g $ARGOCD_USER_ID argocd && \
 # renovate.json); they must sit immediately above their ARG.
 # https://github.com/FiloSottile/age/releases
 # renovate: datasource=github-releases depName=FiloSottile/age
-ARG AGE_VERSION="v1.3.2"
-# renovate: datasource=github-release-attachments depName=FiloSottile/age digestVersion=v1.3.2
-ARG AGE_SHA256_AMD64="cbe24006683f8eb669266162894b9a522a1af52f2665fbc63a4bb032ed26ac10"
-# renovate: datasource=github-release-attachments depName=FiloSottile/age digestVersion=v1.3.2
-ARG AGE_SHA256_ARM64="6b8dc4333c53a5a57c9e5834e3a48f92605d7154014cd07269ff3327db5d37f4"
+ARG AGE_VERSION="v1.4.0"
+# renovate: datasource=github-release-attachments depName=FiloSottile/age digestVersion=v1.4.0
+ARG AGE_SHA256_AMD64="63d2f666efd5456eff86c956449ecb322f2b6eb6c5a5af4714ebb318650867cd"
+# renovate: datasource=github-release-attachments depName=FiloSottile/age digestVersion=v1.4.0
+ARG AGE_SHA256_ARM64="2d6f8a8c3eb30f365103993601a71fce71e57eeccf6a4c43c42192f899eab436"
 # install via apt for now
 #ARG JQ_VERSION="1.6"
 # https://github.com/helm/helm/releases (kept on v3.x; helmfile drives helm3, v4 is a breaking major)
