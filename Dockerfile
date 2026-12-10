@@ -240,8 +240,8 @@ ENV PATH="${KREW_ROOT}/bin:$PATH"
 # never gets auto-refreshed. Keep the `v` here and clone "${..._VERSION}" as-is.
 # https://github.com/databus23/helm-diff/releases
 # renovate: datasource=github-tags depName=databus23/helm-diff
-ARG HELM_DIFF_VERSION="v3.15.15"
-ARG HELM_DIFF_SHA="63945947a87e026f2f0a985319fe29b781ae0a35"
+ARG HELM_DIFF_VERSION="v3.15.16"
+ARG HELM_DIFF_SHA="78bca1c5b52b88c7aa5e5de6311901a973b06d7c"
 # https://github.com/aslafy-z/helm-git/releases
 # renovate: datasource=github-tags depName=aslafy-z/helm-git
 ARG HELM_GIT_VERSION="v1.5.2"
