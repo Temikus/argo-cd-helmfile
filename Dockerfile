@@ -114,7 +114,7 @@ ARG AGE_SHA256_ARM64="2d6f8a8c3eb30f365103993601a71fce71e57eeccf6a4c43c42192f899
 ARG HELM3_VERSION="v3.22.2"
 # https://github.com/helmfile/helmfile/releases
 # renovate: datasource=github-releases depName=helmfile/helmfile
-ARG HELMFILE_VERSION="1.8.6"
+ARG HELMFILE_VERSION="1.8.7"
 # https://github.com/kubernetes-sigs/kustomize/releases
 # renovate: datasource=github-releases depName=kubernetes-sigs/kustomize extractVersion=^kustomize/v(?<version>.+)$
 ARG KUSTOMIZE5_VERSION="5.8.3"
