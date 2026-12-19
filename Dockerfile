@@ -123,11 +123,11 @@ ARG KUSTOMIZE5_VERSION="5.8.3"
 ARG SOPS_VERSION="v3.13.3"
 # https://github.com/mikefarah/yq/releases
 # renovate: datasource=github-releases depName=mikefarah/yq
-ARG YQ_VERSION="v4.54.3"
-# renovate: datasource=github-release-attachments depName=mikefarah/yq digestVersion=v4.54.3
-ARG YQ_SHA256_AMD64="129534601871538efe0ba4c5e62a34fb1d5f469bcb975c4fddeb467d82974973"
-# renovate: datasource=github-release-attachments depName=mikefarah/yq digestVersion=v4.54.3
-ARG YQ_SHA256_ARM64="89f69310b61b68d1245065a1241d1fc843f7a36cd6103ffd77ad987613bd1b67"
+ARG YQ_VERSION="v4.55.1"
+# renovate: datasource=github-release-attachments depName=mikefarah/yq digestVersion=v4.55.1
+ARG YQ_SHA256_AMD64="6e92be74575f4a03255b0aff9f7fcba37071a26c955387d4f62ca21ed4e190e9"
+# renovate: datasource=github-release-attachments depName=mikefarah/yq digestVersion=v4.55.1
+ARG YQ_SHA256_ARM64="69d0349df0e6b6bcedc7261d4672c09169505fbbbce277e4a20dcec8ee7580e9"
 
 # relevant for kubectl if installed
 # renovate: datasource=github-releases depName=bitnami-labs/sealed-secrets
