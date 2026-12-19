@@ -134,7 +134,7 @@ ARG YQ_SHA256_ARM64="69d0349df0e6b6bcedc7261d4672c09169505fbbbce277e4a20dcec8ee7
 ARG KUBESEAL_VERSION="0.41.2"
 # curl -v -L 'https://dl.k8s.io/release/stable.txt'
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
-ARG KUBECTL_VERSION="v1.37.4"
+ARG KUBECTL_VERSION="v1.38.0"
 # https://github.com/kubernetes-sigs/krew/releases/
 # renovate: datasource=github-releases depName=kubernetes-sigs/krew
 ARG KREW_VERSION="v0.5.0"
