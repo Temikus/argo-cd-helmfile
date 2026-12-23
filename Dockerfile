@@ -248,8 +248,8 @@ ARG HELM_GIT_VERSION="v1.5.2"
 ARG HELM_GIT_SHA="8f910e377bf743cc07ce963a696b1e7929aebb80"
 # https://github.com/jkroepke/helm-secrets/releases
 # renovate: datasource=github-tags depName=jkroepke/helm-secrets
-ARG HELM_SECRETS_VERSION="v4.7.11"
-ARG HELM_SECRETS_SHA="17f32635c842e0ab3116aa10242043fc8bfe5a13"
+ARG HELM_SECRETS_VERSION="v4.7.12"
+ARG HELM_SECRETS_SHA="0819fcf517242076598b0f791017658a0ec605fe"
 
 RUN \
   install_helm_plugin() { \
